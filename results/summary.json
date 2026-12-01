@@ -1,0 +1,86 @@
+{
+  "leakage_columns_removed": [
+    "anxiety_score_gad7",
+    "depression_score_phq9"
+  ],
+  "n_features_used": 22,
+  "taskA_binary_screening": {
+    "best_model": "Logistic Regression",
+    "threshold": 0.6227,
+    "test": {
+      "Accuracy": 0.7391,
+      "Balanced Acc": 0.7459,
+      "Precision": 0.8298,
+      "Recall": 0.7124,
+      "Specificity": 0.7794,
+      "F1": 0.7667,
+      "ROC-AUC": 0.8238,
+      "PR-AUC": 0.8759,
+      "MCC": 0.4818,
+      "Brier": 0.1667
+    },
+    "test_95CI": {
+      "Accuracy": [
+        0.7309,
+        0.7469
+      ],
+      "Balanced Acc": [
+        0.7371,
+        0.7541
+      ],
+      "Precision": [
+        0.8195,
+        0.84
+      ],
+      "Recall": [
+        0.7019,
+        0.7226
+      ],
+      "Specificity": [
+        0.7666,
+        0.7925
+      ],
+      "F1": [
+        0.7581,
+        0.7747
+      ],
+      "ROC-AUC": [
+        0.816,
+        0.8316
+      ],
+      "PR-AUC": [
+        0.8684,
+        0.8833
+      ],
+      "MCC": [
+        0.4645,
+        0.4981
+      ],
+      "Brier": [
+        0.1627,
+        0.1706
+      ]
+    },
+    "friedman_p": 8.726386940528368e-05,
+    "min_pairwise_mcnemar_p": 0.019396944540338364
+  },
+  "taskB_ordinal_grading": {
+    "best_model": "Logistic Regression",
+    "test": {
+      "Accuracy": 0.5645,
+      "Balanced Acc": 0.4221,
+      "Macro-F1": 0.4392,
+      "Weighted-F1": 0.5458,
+      "QWK": 0.5365,
+      "MAE (levels)": 0.4504,
+      "Within-1 Acc": 0.9851
+    }
+  },
+  "top5_shap_features": [
+    "Mood-Stress gap",
+    "Sleep (h/day)",
+    "Social interaction",
+    "Stress level",
+    "Mood rating"
+  ]
+}

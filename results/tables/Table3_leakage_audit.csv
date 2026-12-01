@@ -1,0 +1,4 @@
+Feature set,CV accuracy (mean),CV accuracy (SD)
+Clinical scores only (GAD-7 + PHQ-9),1.0,0.0
+All features (incl. GAD-7 + PHQ-9),0.9999800000000001,3.999999999999559e-05
+Lifestyle features only (leakage-free),0.5626399999999999,0.0029316207121658647
